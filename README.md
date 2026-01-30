@@ -58,3 +58,4 @@ hello-react/
 - React 18.3.1
 - Vite 6.0.11
 - Modern CSS with gradients and animations
+\n## Features\n- Built with Vite and React\n- Styled with modern CSS gradients\n- Automated setup via Moza Assistant
